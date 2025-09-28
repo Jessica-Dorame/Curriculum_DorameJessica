@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    background-image: url('../images/bannerJRDG1.png');
+    background-repeat: repeat;
+    background-attachment: fixed;
+    color: rgb(142, 152, 111); /* color general de fuente */
+    margin: 0;
+    padding: 0;
+}
+
+
+header img {
+    width: 150px;
+    border-radius: 50%;
+    margin-top: 10px;
+}
+
+
+header {
+    background-color: rgb(42, 60, 73);
+    color: rgb(206, 135, 80);
+    padding: 20px;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+
+header p img {
+    height: 1em;  
+    width: auto;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+
+header p a {
+    color: rgb(42, 60, 73);
+    text-decoration: none;
+}
+
+header p a:hover {
+    color: #08dbf7; 
+}
+
+
+nav {
+    background-color: rgb(120, 170, 164);
+    padding: 10px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+nav a {
+    margin: 0 15px;
+    color: rgb(42, 60, 73);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #f7f8f6;
+}
+
+
+section {
+    background-color: rgb(247, 241, 213);
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: rgb(43, 60, 72);
+}
+
+section ul li {
+    color: rgb(43, 60, 72);
+}
+
+
+.contenedor-intereses {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.contenedor-intereses div {
+    flex: 1;
+}
+
+
+ul {
+    margin-left: 20px;
+    padding-left: 20px;
+}
+
+
+footer {
+    background-color: rgb(42, 60, 73);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+    clear: both;
+}
+
+footer img {
+    margin: 10px;
+}

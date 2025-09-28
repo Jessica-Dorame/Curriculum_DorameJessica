@@ -1,0 +1,151 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    background-image: url('../images/bannerJRDG1.png');
+    background-repeat: repeat;
+    background-attachment: fixed;
+    color: rgb(246, 239, 212); /*font*/
+    margin: 0;
+    padding: 0;
+}
+
+/*borders & paddings*/
+header {
+    background-color: rgb(226, 152, 91); /*fondo detras de la foto*/
+    color: rgb(229, 152, 93);
+    padding: 20px;
+    border-bottom: 5px solid #13746a;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+header img {
+    width: 150px;
+    border-radius: 50%;
+    border: 3px solid rgb(240, 238, 238);
+    margin-top: 10px;
+}
+
+header section {
+    text-align: center;
+}
+
+
+header h1,
+header h4 {
+    color: white; /*titulo*/
+}
+
+
+header h3 {
+    color: #f5deb3; /*Contacto y enlace titulo */
+}
+
+
+header p a:link,
+header p a:visited {
+    color: #5ac6da; /* Enlaces */
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header p a:hover {
+    color: #f7efd4; /* Cuando pasas el mouse sobre el menú */
+}
+
+header p a:active {
+    color: #5ac6da; 
+}
+
+/*iconos*/
+header p img {
+    height: 1em;  
+    background: transparent;
+    mix-blend-mode: multiply;
+    border-radius: 4ox;
+    width:auto;
+    vertical-align: middle;
+    margin-right: 6px 
+}
+
+nav {
+    background-color: rgb(246, 238, 213); /*menu titulo*/
+    padding: 10px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+nav a {
+    margin: 0 15px;
+    color: #3a4a50; /* Menú intereses y mi horario*/
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #7baba3; /* Al pasar el mouse sobre el menú */
+}
+
+main {
+    padding: 20px;
+}
+
+h1, h2, h3, h4 {
+    margin: 10px 0;
+}
+
+section {
+    background-color: rgb(56, 72, 83);
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+section h2,
+section h3 {
+    color: rgb(61, 191, 214); /* Titulos en articulos*/
+}
+
+
+section article p,
+section article li {
+    color: rgb(238, 226, 171); /* Texto de articulos */
+}
+
+ul {
+    margin-left: 20px;
+    padding-left: 20px;
+}
+
+footer {
+    background-color: #2a3d49;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+footer img {
+    margin: 10px;
+}
+
+footer div {
+    position: relative;
+    z-index: 2;
+}
+
+@media screen and (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    header img {
+        width: 100px;
+    }
+}

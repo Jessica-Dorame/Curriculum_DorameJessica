@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #2c0303;
+    background-image: url('../images/bannerJRDG1.png');
+    background-repeat: repeat;
+    background-attachment: fixed;
+    color:rgb(240, 109, 27); /* color general de fuente */
+    margin: 0;
+    padding: 0;
+}
+header img {
+    width: 150px;
+    border-radius: 50%;
+    margin-top: 10px;
+}
+
+ul {
+    margin-left: 20px;
+    padding-left: 20px;
+}
+
+footer {
+    background-color: rgb(132, 170, 161);
+    color: rgb(16, 3, 51);
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+    clear: both;
+}
+
+footer img {
+    margin: 10px;
+}
+
+main article h1 {
+    color: rgb(43, 61, 72);
+}
+
+header p a:link,
+header p a:visited {
+    color: #136c72; /* Enlaces */
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header p a:hover {
+    color: #04f3df; /* Cuando pasas el mouse sobre el menú */
+}
+
+header p a:active {
+    color: #5ac6da; 
+}
+header p img {
+    height: 1em;  
+    background: transparent;
+    mix-blend-mode: multiply;
+    border-radius: 4ox;
+    width:auto;
+    vertical-align: middle;
+    margin-right: 6px 
+}
+nav {
+    background-color: rgb(241, 183, 106); /*menu titulo*/
+    padding: 10px;
+    text-align: center;
+    margin-top: 15px;
+}
+nav a {
+    margin: 0 15px;
+    color: #3a4a50; /* Menú intereses y mi horario*/
+    font-weight: bold;
+    text-decoration: none;
+}
